@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Enquiry form sent as an email and answered with a reply"><defs><filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1213"/><stop offset="1" stop-color="#07090a"/></linearGradient></defs><rect width="480" height="320" rx="14" fill="url(#bg)"/><rect x=".5" y=".5" width="479" height="319" rx="13.5" fill="none" stroke="#252b2e"/>
+<rect x="50" y="50" width="170" height="220" rx="10" fill="#0f1213" stroke="#39ff14" stroke-width="2" filter="url(#g)"/>
+<rect x="84" y="40" width="102" height="22" rx="6" fill="#161a1c" stroke="#39ff14" stroke-width="2"/>
+<g fill="#252b2e"><rect x="70" y="84" width="130" height="16" rx="4"/><rect x="70" y="112" width="130" height="16" rx="4"/><rect x="70" y="140" width="130" height="16" rx="4"/><rect x="70" y="168" width="130" height="46" rx="4"/></g>
+<rect x="70" y="228" width="60" height="22" rx="5" fill="#39ff14"/>
+<path d="M240 160h60m-12-12l12 12-12 12" fill="none" stroke="#00b8ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"/>
+<rect x="320" y="110" width="120" height="84" rx="10" fill="#0f1213" stroke="#00b8ff" stroke-width="2" filter="url(#g)"/>
+<path d="M322 114l58 44 58-44" fill="none" stroke="#00b8ff" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="430" cy="110" r="14" fill="#b45cff"/><path d="M423 110l5 5 9-10" fill="none" stroke="#041006" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07090a">
+  <meta name="description" content="Contact 051 IT Solutions in Bloemfontein.">
+  <title>Contact - 051 IT Solutions</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="051 logo">051 IT Solutions</a>
+      <nav class="site-nav" aria-label="Main">
+        <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+        <ul id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="eyebrow">Contact</p>
+    <h1>Contact Us</h1>
+    <p class="section-intro">Have a question or want to talk through an idea? Send a message or visit our Bloemfontein office. You can also email us at info@051itsolutions.co.za.</p>
+
+    <div class="form-layout">
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="cname">Name<input type="text" id="cname" name="name" required></label>
+        <label for="cemail">Email<input type="email" id="cemail" name="email" required></label>
+        <label for="cmessage">Message<textarea id="cmessage" name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send</button>
+        <p id="contact-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+      <aside class="aside">
+        <div class="media"><img src="assets/img/contact.svg" alt="Map pin for the Bloemfontein office and an envelope" width="480" height="320"></div>
+        <h2>Looking for a quote?</h2>
+        <p>Use the <a href="enquiry.html">enquiry form</a> to pick a service and describe your project.</p>
+      </aside>
+    </div>
+
+    <section class="section locations">
+      <h2 class="section-title">Our Office</h2>
+      <p class="section-intro">Visit us in Bloemfontein. We also support clients remotely.</p>
+      <div class="offices one">
+        <article class="card"><span class="tag">Head office</span><h2>Bloemfontein</h2><p>123 IT Street, Bloemfontein</p><p>Email: info@051itsolutions.co.za</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="resources.html">IT Tips</a></li>
+        <li><a href="help.html">Help Centre</a></li>
+        <li><a href="process.html">How We Work</a></li>
+        <li><a href="cloud-guide.html">Cloud Guide</a></li>
+        <li><a href="web-guide.html">Website Checklist</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2025 051 IT Solutions | info@051itsolutions.co.za</p>
+    </div>
+  </footer>
+</body>
+</html>
